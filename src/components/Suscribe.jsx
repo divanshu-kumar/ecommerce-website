@@ -1,8 +1,8 @@
 import React from 'react'
-import banner from '../assets/banner.jpg';
+import Banner from '../assets/Banner.jpg';
 
 const bannerImg ={
-  backgroundImage: `url(${banner})`,
+  backgroundImage: `url(${Banner})`,
   backgroundPosition: "center",
   backgroundRepeat: 'no-repeat',
   backgroundSize: 'cover',

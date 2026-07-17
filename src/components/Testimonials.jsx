@@ -1,8 +1,8 @@
 import React from 'react'
 import Victor from '../assets/Victor.jpg';
-import satya from '../assets/satya.jpg';
-import virat from '../assets/virat.jpg';
-import sachin from '../assets/sachin.jpg';
+import Satya from '../assets/Satya.jpg';
+import Virat from '../assets/Virat.jpg';
+import Sachin from '../assets/Sachin.jpg';
 import Slider from 'react-slick';
 
 const TestimonialData = [
