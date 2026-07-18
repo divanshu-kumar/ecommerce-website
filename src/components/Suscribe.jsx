@@ -1,7 +1,7 @@
 import React from 'react'
 import Banner from '../assets/Banner.jpg';
 
-const bannerImg ={
+const BannerImg ={
   backgroundImage: `url(${Banner})`,
   backgroundPosition: "center",
   backgroundRepeat: 'no-repeat',
@@ -15,7 +15,7 @@ const Suscribe = () => {
     <div 
       data-aos = "zoom-in"
       className='bg-gray-100 text-white mb-20'
-      style={bannerImg}
+      style={BannerImg}
     >
       <div className='w-[88%] m-auto backdrop-blur-sm py-10'>
         <div className='space-y-6 max-w-xl mx-auto'>

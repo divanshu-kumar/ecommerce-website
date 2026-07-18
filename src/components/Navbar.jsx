@@ -69,7 +69,7 @@ const Navbar = () => {
                 text-2xl sm:text-3xl flex gap-1'>
                 <img src={Logo} alt="logo" 
                 className='w-10'/>
-                DIVYANSHU DRESSES
+                DRESSES
             </a>
           </div>
           <div className='flex justify-between
